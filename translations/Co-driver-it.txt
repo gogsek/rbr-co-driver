@@ -288,6 +288,7 @@ Ridic je pripraven|The driver is ready|Il pilota è pronto
 Spolujezdec je pripraven|The co-driver is ready|Il navigatore è pronto
 Ridic jeste neni pripraven|The driver is not ready yet|Il pilota non è ancora pronto
 Spolujezdec jeste neni pripraven|The co-driver is not ready yet|Il navigatore non è ancora pronto
+START BEZ KAMARADA|START WITHOUT YOUR FRIEND|PARTI SENZA L'AMICO
 MAS JINOU TRAT NEZ RIDIC|YOU ARE ON A DIFFERENT STAGE|SEI IN UN'ALTRA PROVA
 SPOLUJEZDEC MA JINOU TRAT|CO-DRIVER IS ON A DIFFERENT STAGE|IL NAVIGATORE È IN UN'ALTRA PROVA
 Ridic jede |The driver is on |Il pilota è su 
