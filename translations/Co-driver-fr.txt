@@ -1,0 +1,427 @@
+﻿#L|L|G
+#P|R|D
+#1|flat|à fond
+#2|easy|facile
+#3|fast|rapide
+#4|medium|moyen
+#5|K|K
+#6|square|équerre
+#7|acute|serré
+#8|hairpin|épingle
+#9|acute hairpin|épingle serrée
+#na|to|à
+#DL|LG|LG
+dlouha|long|long
+zuzuje|narrows|rétrécit
+rozsiruje|widens|s'élargit
+utahuje|tightens|se referme
+hodne utahuje|tightens a lot|se referme fort
+otevira|opens|s'ouvre
+nerez|don't cut|pas de corde
+rezat|cut|corde
+mozna|maybe|peut-être
+pak utahuje|then tightens|puis se referme
+pak otevira|then opens|puis s'ouvre
+krizovatka|junction|carrefour
+dvojita|double|double
+hak|hook|crochet
+klame|deceptive|trompeur
+sraz|drop|ravin
+kluzke|slippery|glissant
+horizont|crest|crête
+odboc|turn|tourne
+kratka|short|court
+odboc kratka|turn short|tourne court
+do|into|sur
+a|and|et
+na|onto|sur
+krouti|twisty|sinueux
+pres horizont|over crest|sur crête
+brod|watersplash|gué
+opatrne|care|prudence
+hrbol|bump|bosse
+hrboly|bumps|bosses
+skok|jump|saut
+velky skok|big jump|gros saut
+START|START|DÉPART
+CIL|FINISH|ARRIVÉE
+mezicas|split|temps inter
+most|bridge|pont
+na most|onto bridge|sur pont
+pres most|over bridge|sur le pont
+rovne|straight|tout droit
+drz vpravo|keep right|serre à droite
+drz vlevo|keep left|serre à gauche
+drz stred|keep middle|au milieu
+pozor|caution|attention
+propad|dip|creux
+dira|hole|trou
+pozor voda|caution water|attention eau
+sikana|chicane|chicane
+sikana zleva|chicane left entry|chicane par la gauche
+sikana zprava|chicane right entry|chicane par la droite
+zleva|from left|par la gauche
+zprava|from right|par la droite
+leva|left|gauche
+prava|right|droite
+leva do|left into|gauche sur
+prava do|right into|droite sur
+vpravo okolo|right around|contourne à droite
+vlevo okolo|left around|contourne à gauche
+leva pres|left over|gauche sur
+prava pres|right over|droite sur
+kolecko vpravo|donut right|donut à droite
+kolecko vlevo|donut left|donut à gauche
+kruhovy objezd|roundabout|rond-point
+brzdi|brake|freine
+STOP|STOP|STOP
+plny plyn|full throttle|plein gaz
+zpomaluje se|slowing|ralentit
+hrbolate brzdeni|bumpy braking|freinage bosselé
+kluzke brzdeni|slippery braking|freinage glissant
+krokem|very slow|au pas
+na sotolinu|onto gravel|sur terre
+na asfalt|onto tarmac|sur asphalte
+na beton|onto concrete|sur béton
+na dlazbu|onto cobbles|sur pavés
+na snih|onto snow|sur neige
+na led|onto ice|sur glace
+sotolina|gravel|terre
+asfalt|tarmac|asphalte
+led|ice|glace
+cerny led|black ice|verglas
+spina|dirty|sale
+hlina|mud|boue
+koleje|ruts|ornières
+hluboke koleje|deep ruts|ornières profondes
+kolej|rut|ornière
+hrubsi povrch|rough surface|sol rugueux
+tunel|tunnel|tunnel
+koleje vlaku|railway|voie ferrée
+pres koleje|over railway|sur voie ferrée
+obrubnik|kerb|bordure
+ostruvek|traffic island|îlot
+uzkou branou|through narrow gate|portail étroit
+branou|through gate|par le portail
+mezi baliky|between bales|entre les bottes
+dalsi kolo|next lap|tour suivant
+na vyjezd|to exit|vers la sortie
+velmi kratka|very short|very short
+pozde|late|tard
+lehce|slightly|slightly
+pomalu|slow|slow
+silne|heavy|heavy
+zpomaluje|slowing|slowing
+velmi dlouha|very long|very long
+delsi|longer|longer
+extra dlouha|extra long|extra long
+kulata|round|round
+ostra|sharp|sharp
+tesna|tight|tight
+minus|minus|minus
+plus|plus|plus
+na dve casti|in two parts|in two parts
+na tri casti|in three parts|in three parts
+na ctyri casti|in four parts|in four parts
+presne|precise|precise
+krouti se|twisty|twisty
+trochu otevira|opens a little|opens a little
+otevira pozde|opens late|opens late
+otevira brzy|opens early|opens early
+otevira pres horizont|opens over crest|opens over crest
+utahuje pozde|tightens late|tightens late
+utahuje brzy|tightens early|tightens early
+trochu utahuje|tightens a little|tightens a little
+utahuje pres horizont|tightens over crest|tightens over crest
+komprese|compression|compression
+velka komprese|big compression|big compression
+mala komprese|small compression|small compression
+trochu rezat|small cut|small cut
+hodne rezat|big cut|big cut
+nerez pozde|don't cut late|don't cut late
+nerez brzy|don't cut early|don't cut early
+drz uvnitr|keep in|keep in
+drz venku|keep out|keep out
+opatrne uvnitr|care inside|care inside
+opatrne venku|care outside|care outside
+uvnitr|inside|inside
+venku|outside|outside
+stopa|line|line
+na krizovatce|at junction|at junction
+za krizovatkou|after junction|after junction
+na vjezdu|on entry|on entry
+na vyjezdu|on exit|on exit
+na horizontu|at crest|at crest
+u sloupku|at post|at post
+u znacky|at sign|at sign
+u pasky|at tape|at tape
+u banneru|at banner|at banner
+u baliku|at bale|at bale
+u stromu|at tree|at tree
+u kere|at bush|at bush
+spatny sklon|bad camber|bad camber
+sklon|camber|camber
+schovana|hidden|hidden
+slepa|blind|blind
+hazi|unsettling|unsettling
+mirne vpravo|slightly right|slightly right
+mirne vlevo|slightly left|slightly left
+pada|falls|falls
+z kopce|downhill|downhill
+do kopce|uphill|uphill
+prudce do kopce|steep uphill|steep uphill
+bokem|sideways|sideways
+kamen uvnitr|rock inside|rock inside
+kamen venku|rock outside|rock outside
+kameny uvnitr|rocks inside|rocks inside
+sloupek uvnitr|post inside|post inside
+sloupek venku|post outside|post outside
+sloupek brzy|post early|post early
+sloupek pozde|post late|post late
+balik uvnitr|bale inside|bale inside
+balik venku|bale outside|bale outside
+pneumatiky uvnitr|tyres inside|tyres inside
+pneumatiky venku|tyres outside|tyres outside
+strom uvnitr|tree inside|tree inside
+strom venku|tree outside|tree outside
+plot uvnitr|fence inside|fence inside
+plot venku|fence outside|fence outside
+svodidla uvnitr|barrier inside|barrier inside
+svodidla venku|barrier outside|barrier outside
+znacka uvnitr|sign inside|sign inside
+znacka venku|sign outside|sign outside
+zed uvnitr|wall inside|wall inside
+zed venku|wall outside|wall outside
+klada venku|log outside|log outside
+povrch|surface|surface
+prikop venku|ditch outside|ditch outside
+sraz venku|drop outside|drop outside
+grip uvnitr|grip inside|grip inside
+grip venku|grip outside|grip outside
+grip uprostred|grip in middle|grip in middle
+kluzky vyjezd|slippery exit|slippery exit
+ciste|clean|clean
+maly horizont|small crest|small crest
+pres maly horizont|over small crest|over small crest
+pokracuje pres horizont|continues over crest|continues over crest
+pres pozdni horizont|over late crest|over late crest
+pres dva horizonty|over two crests|over two crests
+pres tri horizonty|over three crests|over three crests
+pres dlouhy horizont|over long crest|over long crest
+dlouhy horizont|long crest|long crest
+dvojity horizont|double crest|double crest
+horizont do leve|crest into left|crest into left
+na horizont|to crest|to crest
+velky pozor|double caution|double caution
+obrovsky pozor|triple caution|triple caution
+dulezite|important|important
+pamatuj|remember|remember
+na hrbol|onto bump|onto bump
+pres hrboly|over bumps|over bumps
+skok, pribrzdi|jump, slow down|jump, slow down
+pribrzdi|slow down|slow down
+maly skok|small jump|small jump
+pres skok|over jump|over jump
+pres skok, pribrzdi|over jump, slow down|over jump, slow down
+pres maly skok|over small jump|over small jump
+pres velky skok|over big jump|over big jump
+dvojity skok|double jump|double jump
+do propadu|into dip|into dip
+tesne|tight|tight
+uzke|narrow|narrow
+na uzsi cestu|onto narrower road|onto narrower road
+mala cesta|small road|small road
+na sirsi cestu|onto wider road|onto wider road
+velka cesta|big road|big road
+krouti zleva|twisty from left|twisty from left
+krouti zprava|twisty from right|twisty from right
+prava leva|right left|right left
+leva prava|left right|left right
+odvahu|be brave|be brave
+ver|trust|trust
+trpelive|be patient|be patient
+velmi kluzke|very slippery|very slippery
+mozna kluzke|maybe slippery|maybe slippery
+sloupek|post|post
+sloupky|posts|posts
+pesina|path|path
+balik|bale|bale
+dva baliky|two bales|two bales
+tri baliky|three bales|three bales
+baliky|bales|bales
+rost|cattle grid|cattle grid
+K tehle trati nemam noty|No pacenotes for this stage|Pas de notes pour cette spéciale
+Konec zkousky|Stage finished|Fin de la spéciale
+ bodu| points| points
+ b| p| pt
+Vyborne|Excellent|Excellent
+Velmi dobre|Very good|Très bien
+Dobre|Good|Bien
+Spatny cas|Bad timing|Mauvais moment
+Neprecteno|Missed|Manqué
+Combo|Combo|Combo
+Vsechno sedelo|All on time|Tout était juste
+Kde to nesedlo|Where it was off|Où ça a raté
+CTI:  |READ:  |LIS :  
+Priprav se...|Get ready…|Prépare-toi…
+Priprav se ke cteni...|Get ready to read…|Prépare-toi à lire…
+Cekej na start|Wait for the start|Attends le départ
+Dalsi nota za |Next note in |Prochaine note dans 
+cti za...|read in…|lis dans…
+neprecteno|missed|manqué
+moc brzy|too early|trop tôt
+brzy|early|tôt
+Souhrn posledni jizdy|Last run summary|Résumé du dernier passage
+Body: %d|Score: %d|Score : %d
+Precteno vcas: %d z %d|Read on time: %d of %d|Lues à temps : %d sur %d
+Stisknuto moc brzy: %d|Pressed too early: %d|Appuis trop tôt : %d
+Neprecteno: %d|Missed: %d|Manquées : %d
+Nejdelsi combo: %d|Longest combo: %d|Meilleur combo : %d
+Predstih not: %.1f s|Notes ahead by: %.1f s|Avance des notes : %.1f s
+V prumeru mackas o %.2f s brzy.|On average you press %.2f s early.|En moyenne tu appuies %.2f s trop tôt.
+V prumeru mackas o %.2f s pozde.|On average you press %.2f s late.|En moyenne tu appuies %.2f s trop tard.
+Ridic jeste neni na trati|The driver is not on the stage yet|Le pilote n'est pas encore sur la spéciale
+Spolujezdec jeste neni na trati|The co-driver is not on the stage yet|Le copilote n'est pas encore sur la spéciale
+Ridic jeste nacita|The driver is still loading|Le pilote charge encore
+Spolujezdec jeste nacita|The co-driver is still loading|Le copilote charge encore
+Ridic je pripraven|The driver is ready|Le pilote est prêt
+Spolujezdec je pripraven|The co-driver is ready|Le copilote est prêt
+Ridic jeste neni pripraven|The driver is not ready yet|Le pilote n'est pas encore prêt
+Spolujezdec jeste neni pripraven|The co-driver is not ready yet|Le copilote n'est pas encore prêt
+MAS JINOU TRAT NEZ RIDIC|YOU ARE ON A DIFFERENT STAGE|TU N'AS PAS LA MÊME SPÉCIALE
+SPOLUJEZDEC MA JINOU TRAT|CO-DRIVER IS ON A DIFFERENT STAGE|LE COPILOTE A UNE AUTRE SPÉCIALE
+Ridic jede |The driver is on |Le pilote roule sur 
+Ma |They have |Il a 
+jine auto, ridic ma |different car, driver has |autre voiture, le pilote a 
+jine pocasi, ridic ma |different weather, driver has |autre météo, le pilote a 
+PRIPRAVEN|READY|PRÊT
+RIDIC UZ STARTUJE, STISKNI START!|DRIVER IS STARTING, PRESS START!|LE PILOTE PART, APPUIE SUR START !
+SPOLUJEZDEC UZ STARTUJE, STISKNI START!|CO-DRIVER IS STARTING, PRESS START!|LE COPILOTE PART, APPUIE SUR START !
+STISKNI START|PRESS START|APPUIE SUR START
+RSF ti drzi odpocet, pust ho zapalovanim.|RSF is holding your countdown, release it with the ignition.|RSF retient ton compte à rebours, lance-le avec le contact.
+START: PODRZ ZAPALOVANI|START: HOLD THE IGNITION|DÉPART : MAINTIENS LE CONTACT
+POCKEJ NA SPOLUJEZDCE|WAIT FOR THE CO-DRIVER|ATTENDS LE COPILOTE
+Odpocet spusti ridic|The driver starts the countdown|Le pilote lance le compte à rebours
+V RSF zapni pauzu odpoctu (pausecountdown), pak odstartujes zapalovanim|Turn on the countdown pause (pausecountdown) in RSF to start with the ignition|Active la pause du compte à rebours (pausecountdown) dans RSF pour démarrer au contact
+NOTY %.1f s PREDEM|NOTES %.1f s AHEAD|NOTES %.1f s À L'AVANCE
+SPOLUJEZDEC PAUZNUL HRU|CO-DRIVER PAUSED THE GAME|LE COPILOTE EST EN PAUSE
+RIDIC PAUZNUL HRU|DRIVER PAUSED THE GAME|LE PILOTE EST EN PAUSE
+RIDIC UKONCIL JIZDU|DRIVER HAS LEFT THE STAGE|LE PILOTE A QUITTÉ LA SPÉCIALE
+Ukonci zkousku a vrat se na stranku Co-driver|Leave the stage and go back to the Co-driver page|Quitte la spéciale et reviens à la page Co-driver
+TUHLE TRAT NEMAS|YOU DON'T HAVE THIS STAGE|TU N'AS PAS CETTE SPÉCIALE
+RIDIC JEDE: |DRIVER IS ON: |LE PILOTE ROULE : 
+VYBER: |CHOOSE: |CHOISIS : 
+Otevri Practice a dej Start Stage|Open Practice and choose Start Stage|Ouvre Practice et choisis Start Stage
+, trat i auto jsou pripravene|, stage and car are set|, spéciale et voiture sont réglées
+nastav|set|règle
+rano|morning|matin
+poledne|noon|midi
+vecer|evening|soir
+sucho|dry|sec
+vlhko|damp|humide
+mokro|wet|mouillé
+Je nova verze %d: github.com/%s|New version %d is out: github.com/%s|Nouvelle version %d : github.com/%s
+Hlidat nove verze|Check for new versions|Vérifier les nouvelles versions
+Zepta se GitHubu na cislo posledni verze. Nic nestahuje ani neposila.|Asks GitHub for the latest version number. Downloads and sends nothing.|Demande à GitHub le numéro de la dernière version. Ne télécharge et n'envoie rien.
+Zabalit zaznamy pro nahlaseni chyby|Pack logs for a bug report|Regrouper les journaux pour signaler un bug
+Enter: ulozi zaznamy do jednoho souboru. Adresa kamarada v nem neni.|Enter: saves the logs into one file. Your friend's address is left out.|Entrée : enregistre les journaux dans un fichier. Sans l'adresse du copain.
+Hotovo:|Done:|Terminé :
+Nejde ulozit:|Can't save:|Impossible d'enregistrer :
+MATE KAZDY JINOU VERZI PLUGINU|YOU HAVE DIFFERENT PLUGIN VERSIONS|VOS VERSIONS DU PLUGIN DIFFÈRENT
+Posli kamaradovi svuj Co-driver.dll|Send your Co-driver.dll to your friend|Envoie ton Co-driver.dll à ton coéquipier
+Vezmi si od kamarada jeho Co-driver.dll|Get the Co-driver.dll from your friend|Récupère le Co-driver.dll de ton coéquipier
+trat cislo %d|stage number %d|spéciale numéro %d
+Trat |Stage |Spéciale 
+auto z puvodni hry|car from the original game|voiture du jeu d'origine
+mezernik|space|espace
+tlacitko %d|button %d|bouton %d
+krizek nahoru|D-pad up|croix haut
+krizek vpravo|D-pad right|croix droite
+krizek dolu|D-pad down|croix bas
+krizek vlevo|D-pad left|croix gauche
+Role|Role|Rôle
+Ridic|Driver|Pilote
+Spolujezdec|Co-driver|Copilote
+Adresa kamarada|Friend's address|Adresse du coéquipier
+Pripojit|Connect|Connecter
+Odpojit|Disconnect|Déconnecter
+Notysek|Notebook|Carnet
+vypnuto|off|désactivé
+ZAPNUTO|ON|ACTIVÉ
+jen cteni|reading only|lecture seule
+jako WRC (tlacitko)|like WRC (button)|comme WRC (bouton)
+Noty driv / pozdeji|Notes earlier / later|Notes plus tôt / plus tard
+Pripraven / cteni not|Ready / reading notes|Prêt / lecture des notes
+Nastaveni|Settings|Réglages
+>> Stiskni tlacitko pro noty DRIV|>> Press the button for notes EARLIER|>> Appuie sur le bouton : PLUS TÔT
+>> Stiskni tlacitko pro noty POZDEJI|>> Press the button for notes LATER|>> Appuie sur le bouton : PLUS TARD
+>> Stiskni tlacitko pro PRIPRAVEN a cteni not|>> Press the button for READY and reading|>> Appuie sur le bouton : PRÊT et lecture
+POZOR: kamarad ma starsi verzi pluginu, posli mu svuj Co-driver.dll|WARNING: your friend has an older version, send them your Co-driver.dll|ATTENTION : ton coéquipier a une ancienne version, envoie ton Co-driver.dll
+POZOR: kamarad ma novejsi verzi pluginu, vezmi si od nej Co-driver.dll|WARNING: your friend has a newer version, get their Co-driver.dll|ATTENTION : ton coéquipier a une version plus récente, prends son Co-driver.dll
+Sipka vlevo: smazat znak    Sipka vpravo: vlozit ze schranky|Left arrow: delete a character    Right arrow: paste|Flèche gauche : effacer    Flèche droite : coller
+Cekam na kamarada...|Waiting for your friend...|En attente du coéquipier...
+Oba mate stejnou roli, jeden ji zmente|You both have the same role, one of you must change it|Vous avez le même rôle, l'un de vous doit changer
+Kamarad pripojen, odezva %d ms|Friend connected, ping %d ms|Coéquipier connecté, ping %d ms
+Spust zkousku v RSF, spolujezdci se ukaze, co ma vybrat|Start a stage in RSF, the co-driver will see what to choose|Lance une spéciale dans RSF, le copilote verra quoi choisir
+Pockej, az ridic spusti zkousku. Pak otevri Practice a dej Start Stage.|Wait for the driver to start. Then open Practice and choose Start Stage.|Attends que le pilote lance la spéciale. Puis Practice et Start Stage.
+Enter: zmenit. Mezernik funguje porad.   Zkouska:|Enter: change. Space always works.   Test:|Entrée : changer. Espace marche toujours.   Test :
+STISKNUTO|PRESSED|APPUYÉ
+Nabidka je zamcena. Klavesa, tlacitko na volantu nebo ovladaci. Po 15 s se to zrusi.|The menu is locked. Key, wheel or controller button. Cancels after 15 s.|Menu verrouillé. Touche, bouton du volant ou de la manette. Annulé après 15 s.
+Enter: zmenit tlacitka. Za jizdy s nimi posunes noty o pul sekundy.|Enter: change buttons. They move the notes by half a second while driving.|Entrée : changer les boutons. Ils décalent les notes d'une demi-seconde.
+Sipky: vyber a zmena    Cisla: adresa    Enter: potvrdit|Arrows: select and change    Digits: address    Enter: confirm|Flèches : choisir et changer    Chiffres : adresse    Entrée : valider
+Sipky: vyber a zmena    Enter: potvrdit|Arrows: select and change    Enter: confirm|Flèches : choisir et changer    Entrée : valider
+Posledni jizda: %d bodu   (rekord %d)|Last run: %d points   (record %d)|Dernier passage : %d points   (record %d)
+  NOVY REKORD|  NEW RECORD|  NOUVEAU RECORD
+Vyborne %d, velmi dobre %d, dobre %d, spatny cas %d, neprecteno %d, combo %d|Excellent %d, very good %d, good %d, bad timing %d, missed %d, combo %d|Excellent %d, très bien %d, bien %d, mauvais moment %d, manqué %d, combo %d
+Nesedelo:|Off at:|Raté à :
+   (cely seznam je v Co-driver-souhrn.txt)|   (full list in Co-driver-souhrn.txt)|   (liste complète dans Co-driver-souhrn.txt)
+Nejdriv se odpoj.|Disconnect first.|Déconnecte-toi d'abord.
+Nemam zaznam jizdy.|No recorded run.|Aucun enregistrement.
+spust stejnou zkousku jako ridic|start the same stage as the driver|lance la même spéciale que le pilote
+cekam na ridice|waiting for the driver|en attente du pilote
+ridic ma jinou trat|the driver is on another stage|le pilote a une autre spéciale
+pripraveno|ready|prêt
+jedes s ridicem|you are riding with the driver|tu roules avec le pilote
+ridic stoji nebo vypadlo spojeni|driver stopped or connection lost|pilote arrêté ou connexion perdue
+ridic je v cili|the driver has finished|le pilote est arrivé
+posilam svou jizdu|sending your driving|envoi de ta conduite
+Spojeni v posledni jizde: %d vypadku, nejdelsi %.0f ms, rezerva az %.0f ms|Connection last run: %d dropouts, longest %.0f ms, buffer up to %.0f ms|Connexion : %d coupures, la plus longue %.0f ms, tampon max %.0f ms
+Zadej IP adresu kamarada|Enter your friend's IP address|Entre l'adresse IP du coéquipier
+Port je obsazeny. Zavri aplikaci Co-driver.|The port is in use. Close the Co-driver app.|Le port est occupé. Ferme l'application Co-driver.
+Nenasel jsem kresleni hry.|Could not find the game's renderer.|Could not find the game's renderer.
+Nejde se napojit na hru.|Could not hook into the game.|Could not hook into the game.
+cil nejde preskocit, auto stoji pred nim|the finish cannot be skipped, the car stops before it|the finish cannot be skipped, the car stops before it
+Jazyk|Language|Langue
+Odkud brat noty|Notes source|Source des notes
+moje, pak Luppis|mine, then Luppis|les miennes, puis Luppis
+Luppis|Luppis|Luppis
+oficialni|official|officielles
+Zatacky|Corners|Virages
+cisla (9 = nejostrejsi)|numbers (9 = sharpest)|chiffres (9 = le plus serré)
+obracena cisla (1 = nejostrejsi)|reversed numbers (1 = sharpest)|chiffres inversés (1 = le plus serré)
+nazvy|names|noms
+Poradi|Order|Ordre
+Zneni not|Note detail|Détail des notes
+kratke|short|court
+plne|full|complet
+Velikost notysku|Notebook size|Taille du carnet
+Ukazatele podle ridice|Gauges from the driver|Jauges du pilote
+Motor podle ridice|Engine sound from the driver|Son moteur du pilote
+Zpet|Back|Retour
+Ukazka:|Example:|Exemple :
+Vlastni noty se hledaji v NGPCarMenu\MyPacenotes. Kdyz chybi, vezmou se dalsi v poradi.|Your own notes are looked up in NGPCarMenu\MyPacenotes. If missing, the next source is used.|Tes notes sont dans NGPCarMenu\MyPacenotes. Sinon, la source suivante est utilisée.
+asi|I think|je crois
+nevim|don't know|je ne sais pas
+Nejiste|Unsure|Pas sûr
+Obtiznost|Difficulty|Difficulté
+lehka|easy|facile
+normalni|normal|normale
+tezka|hard|difficile
+expert|expert|expert
+receno: |said: |dit : 
+Nejiste: %d, z toho falesne %d|Unsure: %d, of which wrong %d|Pas sûr : %d, dont fausses %d
+Vyborne %d, velmi dobre %d, nejiste %d, spatny cas %d, neprecteno %d, combo %d|Excellent %d, very good %d, unsure %d, bad timing %d, missed %d, combo %d|Excellent %d, très bien %d, pas sûr %d, mauvais moment %d, manqué %d, combo %d
+Sirsi zelena, dalsi notu vidis predem, chyby nic nestoji.|Wider green zone, you see the next note in advance, mistakes are free.|Zone verte plus large, note suivante visible à l'avance, erreurs gratuites.
+Zluta = nejista nota, muze byt falesna. Kdyz mines, kruh jede znovu.|Yellow = unsure note, it may be wrong. If you miss, the dial starts again.|Jaune = note pas sûre, peut être fausse. Raté : le cadran repart.
+Uzsi zelena, rychlejsi rucicka. Kdyz mines, notu uz nezjistis.|Narrower green zone, faster hand. If you miss, the note is lost.|Zone verte plus étroite, aiguille plus rapide. Raté : la note est perdue.
+Nejuzsi zelena, nejrychlejsi rucicka, dvojnasobny trest za chybu.|Narrowest green zone, fastest hand, double penalty for mistakes.|Zone verte minimale, aiguille la plus rapide, double pénalité par erreur.
