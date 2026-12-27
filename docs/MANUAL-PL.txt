@@ -1,0 +1,103 @@
+﻿CO-DRIVER - wtyczka do Richard Burns Rally (RSF)
+Dwoje graczy, jedno auto. Jedna osoba prowadzi. Druga siedzi we własnej grze
+na fotelu pilota, widzi przejazd na żywo i czyta notatki przez czat głosowy.
+
+INSTALACJA
+1. Zamknij grę.
+2. Skopiuj Co-driver.dll do folderu Plugins w folderze gry. Potrzebują go obie
+   osoby, najlepiej w tej samej wersji.
+3. Plik nie jest podpisany, więc niektóre antywirusy mogą ostrzegać.
+
+WSPÓLNA JAZDA
+1. Obie osoby są w tej samej sieci (domowej albo na przykład Radmin VPN).
+2. Obie w grze: Options > Plugins > Co-driver. Menu jest na początku po
+   angielsku. Po polsku: ostatni wiersz "Settings", pierwszy wiersz
+   "Language", strzałkami na Polski.
+3. "Rola": jedna osoba "Kierowca", druga "Pilot".
+4. "Adres drugiej osoby": adres IP drugiej osoby w tej sieci (w domu zwykle
+   zaczyna się od 192.168., w Radmin VPN od 26.). Wpisz go cyframi albo
+   skopiuj i w tym wierszu naciśnij strzałkę w prawo. Strzałka w lewo usuwa.
+   Backspace wraca do menu.
+5. "Połącz" (Enter). Poczekaj na "Połączono".
+6. Kierowca uruchamia odcinek w RSF jak zwykle. Pilot widzi na dole "KIEROWCA
+   JEDZIE" i nazwę odcinka. Odcinek i auto wybierają się same: otwórz
+   Rallysimfans.hu > Practice i wybierz Start Stage. Jeśli Practice było już
+   otwarte, wyjdź i otwórz je ponownie. Gdy komunikat mówi "ustaw...", ustaw
+   pogodę ręcznie.
+7. Gra czeka przed 3-2-1. Pilot naciska SPACJĘ (A na padzie Xbox, krzyżyk na
+   padzie PlayStation) = GOTOWY, a kierowca to widzi. Potem kierowca przez
+   około sekundę TRZYMA ZAPŁON i 3-2-1 rusza u obu osób.
+8. Kierowca musi mieć w RSF włączoną pauzę odliczania (RallySimFans.ini,
+   pausecountdown = true). Bez niej GOTOWY naciskają obie osoby.
+9. Pilot: kamera z kabiny, nie skręcaj i nie dodawaj gazu. Też przejedziesz
+   przez metę, ale czas nie zostanie zapisany. Potem zakończ odcinek przez
+   menu.
+
+CZYTANIE NOTATEK
+- Gdy wskazówka dojdzie do zielonego pola na górze, naciśnij SPACJĘ (albo A /
+  krzyżyk). Notatki się odsłonią. Od razu je przeczytaj.
+- Wiersz "Notatnik" przełącza "jak WRC (przycisk)", "tylko czytanie" i
+  "wyłączone". W trybie "tylko czytanie" koło wypełnia się na niebiesko i nic
+  się nie naciska. Pełne koło = nowa notatka.
+- Notatki pochodzą z komputera pilota: najpierw własne, potem pakiet Luppis,
+  potem oficjalne.
+- Podczas jazdy Page Up = notatki pół sekundy wcześniej, Page Down = pół
+  sekundy później. Może to nacisnąć każda z osób.
+- Inne przyciski: wiersze "Notatki wcześniej / później" i "Gotowy / czytanie
+  notatek", Enter, potem przycisk na kierownicy lub padzie.
+- Po przejeździe zobaczysz, gdzie czytanie nie pasowało. Pełna lista jest w
+  Plugins\Co-driver-souhrn.txt.
+
+CO ZNACZĄ KARTY
+- Notatnik pisze każdą notatkę także słowami. Zielona karta = szybki zakręt,
+  czerwona = ostry.
+- Pod kartą: "w" = od razu w następny, liczba = metry do następnego.
+- Znaki na karcie: > zacieśnia, >> mocno zacieśnia, < otwiera, >5 lub <4 = do
+  tego stopnia, DŁ długi, zielony ptaszek = tnij, czerwone przekreślone koło =
+  nie tnij, ? może.
+- Znaki w trójkącie: ! ostrożnie, !! uwaga, auto ze znakiem zapytania = przez
+  szczyt, fale = bród. Zielona strzałka w kole = której strony się trzymać.
+
+POZIOM TRUDNOŚCI
+"Ustawienia" > "Poziom trudności", dotyczy osoby, która czyta. Każdy poziom ma
+na każdym odcinku własny rekord.
+- Zielone = poprawna notatka. Żółte = "chyba L9": kierunek lub liczba mogą być
+  błędne. Mniej więcej co trzecia niepewna notatka jest poprawna.
+- łatwy: szersze zielone, wolniejsza wskazówka, następna notatka widoczna, bez
+  fałszywych notatek, błędy nic nie kosztują. Punkty 0,5x.
+- normalny: żółte daje niepewne notatki. Po pudle koło rusza od nowa. Punkty
+  1x.
+- trudny: węższe zielone, szybsza wskazówka. Po pudle widać tylko "nie wiem".
+  Punkty 1,5x.
+- ekspert: najwęższe i najszybsze, podwójna kara. Punkty 2x.
+
+USTAWIENIA
+Ostatni wiersz strony wtyczki. Strzałki w lewo i w prawo zmieniają wartość,
+zapisuje się od razu. Każda osoba ma własne ustawienia.
+- "Źródło notatek": moje, potem Luppis / Luppis / oficjalne.
+- "Zakręty": liczby 1 do 9 (9 = najostrzejszy), WRC (Fl 6 5 4 3 Sq 2 Hp Ac),
+  WRC odwrotnie (Fl 1 2 3 4 Sq 5 Hp Ac) albo liczby 9 do 1. Fl = flat, Sq =
+  square, Hp = hairpin, Ac = acute hairpin.
+- "Kolejność": L5 lub 5L. "Szczegóły notatek": krótkie lub pełne. "Rozmiar
+  notatnika".
+- "Wskaźniki kierowcy" i "Dźwięk silnika kierowcy": pilot widzi wskaźniki
+  kierowcy, a w takim samym aucie słyszy też jego silnik.
+- "Sprawdzaj nowe wersje": po otwarciu strony pyta GitHub o numer ostatniej
+  wersji. Niczego nie pobiera i nic o tobie nie wysyła.
+W Co-driver.ini pod [codriver]: volant=1 zostawia pilotowi siłę na kierownicy,
+vibrace=1 zostawia wibracje pada.
+
+ZGŁOSZENIE BŁĘDU
+Zaraz po przejeździe: "Ustawienia" > "Spakuj logi do zgłoszenia błędu".
+Powstanie Plugins\Co-driver-zaznamy.zip z logami i ustawieniami. Adresu
+drugiej osoby w nim nie ma. Nic nie wysyła się samo, plik dołączasz ręcznie.
+
+POPRAWIENIE TŁUMACZENIA
+Weź plik swojego języka z folderu translations w projekcie, na przykład
+Co-driver-pl.txt. W każdym wierszu zmieniaj tylko część po drugim | i zostaw
+znaczniki takie jak %d i %s. Połóż plik obok Co-driver.dll i uruchom grę
+ponownie.
+
+GDY NIE MA POŁĄCZENIA
+Zezwólcie na grę w zaporze Windows na obu komputerach i sprawdźcie, czy macie
+różne role.
