@@ -7,7 +7,7 @@
 #include <cstdlib>
 #include <mutex>
 #include <string>
-static const int VERZE = 42; // cislo verze na strance pluginu, zvysit s kazdou vydanou verzi
+static const int VERZE = 43; // cislo verze na strance pluginu, zvysit s kazdou vydanou verzi
 static const int BUILD = 26; // zvysit jen kdyz se zmeni to, co si hry posilaji (jina cisla = varovani, ze ma kazdy jinou verzi)
 #pragma pack(push, 1)
 struct InfoMsg { int build, step; float lead; }; // nove polozky jen na konec, starsi verze pak ctou zacatek
